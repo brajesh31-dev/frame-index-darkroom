@@ -1,0 +1,2 @@
+# Deployment draft
+Set the actual project prefix base URL including trailing slash, regenerate and verify all routes. The pinned Pages workflow rebuilds source, validates deterministic/static, model, synthetic actual app, local HTTP and real installed Chrome before uploading the site artifact. Separate deploy job is main-only and narrowly scoped to Pages/id-token. CodeQL analyzes JS/Python/Actions. Resolve findings rather than weakening checks. Local Chrome unavailable, hosted run required. No public release, registry, commerce or licence grant in this candidate.
