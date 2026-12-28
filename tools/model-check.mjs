@@ -1,0 +1,4 @@
+import assert from 'node:assert/strict';import {DEFAULT,normalize,crop,RATIOS} from '../src/model.mjs';
+assert.deepEqual(normalize(null),DEFAULT);assert.deepEqual(crop(DEFAULT),[0,0,1200,900]);assert.deepEqual(crop({ratio:'1:1'}),[150,0,900,900]);assert.deepEqual(crop({ratio:'16:9'}),[0,112.5,1200,675]);assert.deepEqual(crop({ratio:'3:4',zoom:200,x:100,y:0}),[862.5,0,337.5,450]);assert.equal(normalize({zoom:999,x:-8,y:Infinity}).zoom,250);assert.equal(normalize({zoom:999,x:-8,y:Infinity}).x,0);assert.equal(normalize({zoom:999,x:-8,y:Infinity}).y,50);
+for(const ratio of Object.keys(RATIOS))for(const zoom of [100,150,250])for(const x of [0,50,100])for(const y of [0,50,100]){const [a,b,w,h]=crop({ratio,zoom,x,y});assert.ok(a>=0&&b>=0&&w>0&&h>0&&a+w<=1200.02&&b+h<=900.02);assert.ok(Math.abs(w/h-RATIOS[ratio])<.001)}
+console.log('PASS exact full/cropped rectangles and 108 bounded ratio/zoom/pan combinations.');
