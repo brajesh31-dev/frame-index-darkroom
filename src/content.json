@@ -1,0 +1,9 @@
+{
+ "base":"https://brajesh31-dev.github.io/frame-index-darkroom/",
+ "plates":[
+ {"id":"arc","number":"01","title":"Arc / Still Life","kind":"Shape","summary":"An original abstract still life built from a bent plane and two contrasting volumes.","reading":"The curved edge interrupts the heavy dark foreground; a small amber circle counterbalances the broader field. Try a narrow portrait crop and compare how the outside shape disappears.","alt":"Original abstract composition of a charcoal curved plane, pale circle and amber disc."},
+ {"id":"linen","number":"02","title":"Linen / Interval","kind":"Texture","summary":"A fictional material study of overlapping folds and varied intervals.","reading":"A broad pale region and several diagonal folds suggest depth without depicting a real textile. Cropping toward the right brings the narrow bands together; returning to the whole plate restores the blank field.","alt":"Original abstract composition of overlapping cream and muted-grey diagonal folds."},
+ {"id":"prism","number":"03","title":"Prism / Colour","kind":"Colour","summary":"An original geometric composition of three transparent-looking coloured fields.","reading":"The coloured fields meet in a small central area. A wider frame prioritises the relation between forms; a tighter view gives the meeting edges visual weight.","alt":"Original abstract composition of red, blue and ochre triangular fields."},
+ {"id":"column","number":"04","title":"Column / Shadow","kind":"Shape","summary":"A fictional architectural still-life study of a cylindrical form and a long shadow.","reading":"The tall column stands against a quiet plane. A wide composition lets the diagonal shadow carry the reading; a portrait crop shifts the emphasis toward the column. This is not a photograph of a real site or a construction drawing.","alt":"Original abstract composition of a tall grey cylinder casting a diagonal charcoal shadow."}
+ ]
+}
