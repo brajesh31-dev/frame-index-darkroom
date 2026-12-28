@@ -1,0 +1,2 @@
+# Contributing
+Provide original conceptual illustrations and distinct interpretive text. Do not use photos of real subjects, locations, clients, copied art, personal data or external services. Preserve bounded crop mathematics and normal native controls, consistent source image dimensions and truthful disclosure. Regenerate source and run static/model/synthetic/HTTP and actual browser checks where available. Distinguish genuine browser runs from synthetic evidence.
