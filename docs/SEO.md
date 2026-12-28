@@ -1,0 +1,2 @@
+# Canonical routes
+The configured base generates each route's internal links, canonical URL, metadata and sitemap. Nine canonical routes include individual plate descriptions, and 404 has noindex and no canonical. The bench accepts an existing plate query for initialization but canonical remains the bench route. Maintain stable plate IDs. Update the base in source before deployment and regenerate. Avoid fictitious real clients, business schema, real portfolio awards, places or photographic metadata.
